@@ -1,5 +1,3 @@
-Here’s a short, copy-paste-able README.md that explains what you did, what the code does, and the results.
-
 # Mini Experiment Report Generator from Results CSV
 
 This repo contains a small task built on top of the [`hello-py`](https://github.com/mati-aichamp/hello-py) starter.  
