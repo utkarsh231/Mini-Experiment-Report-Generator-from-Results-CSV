@@ -117,12 +117,13 @@ Used to submit the final JSON object for grading.
 ## How to Run
 
 From the repo root:
-'''
+```text
 	cd hello-py
 	uv sync               # install dependencies (once)
 	export ANTHROPIC_API_KEY="sk-ant-..."  # set your key
 	uv run main.py
-'''
+```
+
 By default, this will:
 - Run the task 10 times (sequentially),
 - Print success/failure for each run,
